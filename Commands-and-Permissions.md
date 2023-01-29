@@ -26,10 +26,16 @@
 | chatcolor.color.light_purple | &d |
 | chatcolor.color.dark_purple  | &5 |
 
+### Formats
+
+| Permission                     | Access |
+|--------------------------------|----|
+| chatcolor.format.bold          | &l |
+| chatcolor.format.underline     | &n |
+| chatcolor.format.italic        | &o |
+| chatcolor.format.magic         | &k |
+| chatcolor.format.strikethrough | &m |
+| chatcolor.format.reset         | &m |
 
 
-
-| **Format** |        |
-|---------------------|-------|
-|  asd |asd |
 
