@@ -2,6 +2,23 @@
 
 ## Command Permissions
 
+| Users                    | Permission       |
+|:-------------------------|:-----------------:|
+| /chatcolor               |                   |
+| /chatcolor set [pattern] | chatcolor.set     |
+| /chatcolor list          | chatcolor.list    |
+| /chatcolor disable       | chatcolor.disable |
+| /chatcolor gui           | chatcolor.gui     |
+
+
+| Admin                                  | Permission              |
+|:---------------------------------------|:-----------------------:|
+| /chatcoloradmin                        |                         |
+| /chatcoloradmin set [player] [pattern] | chatcolor.admin.set     |
+| /chatcoloradmin disable [player]       | chatcolor.admin.disable |
+| /chatcoloradmin gui [player]           | chatcolor.admin.gui     |
+| /chatcoloradmin reload                 | chatcolor.admin.reload  |
+
 ## Chat Formatting Permissions
 
 ### Legacy Colors
@@ -30,6 +47,7 @@
 
 | Permission                     | Access |
 |--------------------------------|----|
+| chatcolor.format.*             | All format codes |
 | chatcolor.format.bold          | &l |
 | chatcolor.format.underline     | &n |
 | chatcolor.format.italic        | &o |
@@ -37,5 +55,12 @@
 | chatcolor.format.strikethrough | &m |
 | chatcolor.format.reset         | &m |
 
+### Haxadecimal/RGB Colors
 
+| Permission                     | Access |
+|--------------------------------|----|
+| chatcolor.hex.*      | All hex color codes |
+| chatcolor.hex.ffffff | &#ffffff |
+|  chatcolor.hex.\<hex> | Access to custom hex |
+| I can't add all the codes because they exist 16.777.216 | |
 
