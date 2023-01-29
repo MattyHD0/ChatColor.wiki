@@ -61,8 +61,8 @@ example:
 
 ### Formats
 
-| Permission                     | Access |
-|--------------------------------|----|
+| Permission                     | Access           |
+|--------------------------------|------------------|
 | chatcolor.format.*             | All format codes |
 | chatcolor.format.bold          | &l |
 | chatcolor.format.underline     | &n |
@@ -73,10 +73,15 @@ example:
 
 ### Haxadecimal/RGB Colors
 
-| Permission                     | Access |
-|--------------------------------|----|
-| chatcolor.hex.*      | All hex color codes |
-| chatcolor.hex.ffffff | &#ffffff |
-|  chatcolor.hex.\<hex> | Access to custom hex |
-| I can't add all the codes because they exist 16.777.216 | |
+| Permission                                              | Access               |
+|---------------------------------------------------------|----------------------|
+| chatcolor.hex.*                                         | All hex color codes  |
+| chatcolor.hex.ffffff                                    | &#ffffff             |
+|  chatcolor.hex.\<hex>                                   | Access to custom hex |
+| I can't add all the codes because they exist 16.777.216 |                      |
 
+## Misc
+
+| Permission              | Access                                                                   |
+|-------------------------|--------------------------------------------------------------------------|
+| chatcolor.updatenotify  | Receive a chat notification when a new version is available for download |
