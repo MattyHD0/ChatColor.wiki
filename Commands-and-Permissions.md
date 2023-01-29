@@ -20,6 +20,21 @@
 | /chatcoloradmin gui [player]           | chatcolor.admin.gui     |
 | /chatcoloradmin reload                 | chatcolor.admin.reload  |
 
+## Patterns Permissions
+
+This section does not have a static list, since the colors of each pattern are configurable with the `permission` key in the `patterns.yml` file.
+
+Example:
+
+```yaml
+example:
+  permission: 'chatcolor.pattern.example'
+  mode: '...'
+  colors:
+    - '...'
+    - '...'
+```
+
 ## Chat Formatting Permissions
 
 ### Legacy Colors
