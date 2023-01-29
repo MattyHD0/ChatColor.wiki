@@ -2,7 +2,7 @@
 
 ### Commands
 
-| Command                  | Permission       |
+| Command                  | Permission        |
 |:-------------------------|:-----------------:|
 | /chatcolor               |                   |
 | /chatcolor set [pattern] | chatcolor.set     |
