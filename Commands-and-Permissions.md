@@ -1,5 +1,3 @@
-# Commands and Permissions
-
 ## Command Permissions
 
 ### Commands
