@@ -2,7 +2,9 @@
 
 ## Command Permissions
 
-| Users                    | Permission       |
+### Commands
+
+| Command                  | Permission       |
 |:-------------------------|:-----------------:|
 | /chatcolor               |                   |
 | /chatcolor set [pattern] | chatcolor.set     |
@@ -10,8 +12,9 @@
 | /chatcolor disable       | chatcolor.disable |
 | /chatcolor gui           | chatcolor.gui     |
 
+### Admin Commands
 
-| Admin                                  | Permission              |
+| Command                                | Permission              |
 |:---------------------------------------|:-----------------------:|
 | /chatcoloradmin                        |                         |
 | /chatcoloradmin set [player] [pattern] | chatcolor.admin.set     |
