@@ -42,7 +42,7 @@ example:
 | Permission                   | Access                 |
 |------------------------------|------------------------|
 | chatcolor.color.*            | All legacy color codes |
-| chatcolor.color.black        | &l |
+| chatcolor.color.black        | &0 |
 | chatcolor.color.dark_gray    | &8 |
 | chatcolor.color.gray         | &7 |
 | chatcolor.color.white        | &f |
